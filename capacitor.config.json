@@ -1,0 +1,10 @@
+{
+  "appId": "com.atharva.smartplanner",
+  "appName": "SmartPlanner",
+  "webDir": "www",
+  "backgroundColor": "#0F2A3A",
+  "server": {
+    "androidScheme": "https",
+    "allowNavigation": ["smart-planner-jln3.onrender.com"]
+  }
+}
